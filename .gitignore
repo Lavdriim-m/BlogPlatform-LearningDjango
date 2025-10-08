@@ -1,0 +1,27 @@
+# Python
+*.pyc
+__pycache__/
+*.log
+*.pot
+
+# Virtual Environment
+env/
+venv/
+
+# Django
+db.sqlite3
+media/
+static_collected/
+staticfiles/
+local_settings.py
+
+# IDE/Editor
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Other
+*~
+*.swp
+*.swo
